@@ -22,7 +22,7 @@ My experience in warehouse operations shapes how I approach technology: understa
 
 | Project | What it does | Stage |
 | --- | --- | --- |
-| **Kasynets Smart Remote** | An Android TV remote app built for my family's TCL television after our physical remote went missing. A simple interface without advertising interruptions. | Working personal app |
+| **[Kasynets Smart Remote](https://github.com/muratovick06-alt/kasynets-smart-remote)** | An Android TV remote app built for my family's TCL television after our physical remote went missing. A simple interface without advertising interruptions. | Working personal app |
 | **Warehouse Digital Twin & 3D Picking Lab** | Interactive warehouse demonstrations exploring picking, shift capacity, workload and operational KPIs. | Interactive demos |
 | **AI Salon Consultation** | A demonstration of AI-assisted hairstyle recommendations and consultation summaries. | Portfolio demo |
 | **Kasynets AI Buds** | A voice translation prototype exploring Hungarian–Bosnian and Ukrainian–Hungarian conversations using a phone and existing earphones. | Prototype in development |
