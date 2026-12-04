@@ -1,56 +1,30 @@
-<div align="center">
+# Kenan Muratović · Kasynets AI Solutions
 
-# KASYNETS AI SOLUTIONS
+I’m the founder of Kasynets AI Solutions in Budapest, Hungary. I build AI agents, workflow automation and custom apps. My background is in warehouse operations, where a report can tell you when a barcode was scanned and still miss the minutes someone spent waiting at a crossing. I bring the same question to every project: what would help the person doing the work?
 
-### Kenan Muratovic · Budapest, Hungary
+[Explore the Kasynets portfolio](https://kasynets.com/en/) · [Get in touch](https://kasynets.com/en/#contact)
 
-**AI agents · Business automation · Android apps · Interactive 3D web**
+## Try a project
 
-[Explore the portfolio →](https://kasynets.com)
+### [AI Salon Consultation](https://kasynets.com/en/#showcase)
 
-</div>
+A client and stylist can start with a photo, compare five hairstyle suggestions and use the barber guide to discuss what to cut. Try the consultation in your browser.
 
----
+### [3D Picking Lab](https://kasynets.com/3d-picking-lab/?lang=en)
 
-## Real problems are where my projects begin
+Follow a simulated picker through a warehouse crossing to see how traffic changes the time between picks. The 60-second tour introduces the model.
 
-I'm Kenan, the creator of **Kasynets AI Solutions**. I use AI-assisted development to turn practical ideas into working software, from a TV remote for my family to interactive tools for exploring warehouse operations.
+### [Warehouse Digital Twin](https://kasynets.com/warehouse-digital-twin/)
 
-My experience in warehouse operations shapes how I approach technology: understand the workflow, build something useful, test it in practice, and improve it.
+Change staffing or simulate an equipment failure, then compare the effects on capacity and queues. The figures come from the simulation.
 
-## Selected projects
+## Android projects
 
-| Project | What it does | Stage |
-| --- | --- | --- |
-| **[Kasynets Smart Remote](https://github.com/muratovick06-alt/kasynets-smart-remote)** | An Android TV remote app built for my family's TCL television after our physical remote went missing. A simple interface without advertising interruptions. | Working personal app |
-| **Warehouse Digital Twin & 3D Picking Lab** | Interactive warehouse demonstrations exploring picking, shift capacity, workload and operational KPIs. | Interactive demos |
-| **AI Salon Consultation** | A demonstration of AI-assisted hairstyle recommendations and consultation summaries. | Portfolio demo |
-| **Kasynets AI Buds** | A voice translation prototype exploring Hungarian–Bosnian and Ukrainian–Hungarian conversations using a phone and existing earphones. | Prototype in development |
-| **kasynets.com** | A multilingual portfolio presenting AI, automation and interactive web projects. | Live website |
+- **[Kasynets Smart Remote](https://github.com/muratovick06-alt/kasynets-smart-remote)** — When our family lost the remote for our TCL TV, I built an ad-free Android remote we could use at home. The public repository explains local discovery, pairing and device compatibility.
+- **Kasynets AI Buds** — A private voice translation prototype for Hungarian–Bosnian and Ukrainian–Hungarian conversations using a phone and ordinary earphones.
 
-Explore the portfolio and web demonstrations at **[kasynets.com](https://kasynets.com)**.
+## Tools and work
 
-## What I focus on
+I use TypeScript, React and Tailwind CSS for web projects, native Java for Smart Remote, and AI-assisted development across my work. I also create videos and visuals to explain how the projects work.
 
-- **AI agents and business automation:** tools that support practical workflows and reduce repetitive tasks.
-- **Custom applications:** useful software shaped around a specific everyday or business need.
-- **Interactive 3D web:** visual demonstrations that make complex processes easier to explore.
-- **AI-assisted content creation:** video, visuals and digital storytelling for brands.
-
-## Tools across my projects
-
-**TypeScript · React · Tailwind CSS · Android · AI-assisted development**
-
-## Let's build something useful
-
-Interested in AI agents, business automation, a custom app or an interactive demo? Visit **[kasynets.com](https://kasynets.com)** to explore the work and get in touch.
-
----
-
-<div align="center">
-
-**Kenan Muratovic · Kasynets AI Solutions**
-
-*Practical technology starts with a problem worth solving.*
-
-</div>
+If your team has a repetitive task you’d like to automate, [tell me how you handle it today](https://kasynets.com/en/#contact).
