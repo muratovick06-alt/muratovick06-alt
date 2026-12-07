@@ -1,30 +1,29 @@
-# Kenan Muratović · Kasynets AI Solutions
+# 3D Picking Lab
 
-I’m the founder of Kasynets AI Solutions in Budapest, Hungary. I build AI agents, workflow automation and custom apps. My background is in warehouse operations, where a report can tell you when a barcode was scanned and still miss the minutes someone spent waiting at a crossing. I bring the same question to every project: what would help the person doing the work?
+On the warehouse floor, a barcode scan could tell me exactly when I picked an item. It couldn’t tell me how long I’d waited for a crossing to clear. I built **3D Picking Lab** to see where that time goes.
 
-[Explore the Kasynets portfolio](https://kasynets.com/en/) · [Get in touch](https://kasynets.com/en/#contact)
+**[Take the 60-second tour](https://kasynets.com/3d-picking-lab/?lang=en&tour=executive)** · [Read the aisle congestion study](https://kasynets.com/en/warehouse-backlog-study/) · [Get in touch](https://kasynets.com/en/#contact)
 
-## Try a project
+[![Isometric view of pickers and trucks at the central warehouse crossing in 3D Picking Lab](picking-crossing.webp)](https://kasynets.com/3d-picking-lab/?lang=en)
 
-### [AI Salon Consultation](https://kasynets.com/en/#showcase)
+*The central crossing after one simulated hour. Select the image to explore the lab.*
 
-A client and stylist can start with a photo, compare five hairstyle suggestions and use the barber guide to discuss what to cut. Try the consultation in your browser.
+## More projects
 
-### [3D Picking Lab](https://kasynets.com/3d-picking-lab/?lang=en)
+**[Warehouse Digital Twin](https://kasynets.com/warehouse-digital-twin/)**  
+What happens to the queue when a sorter stops? Change staffing or take a sorter offline and compare the estimated backlog across scenarios.
 
-Follow a simulated picker through a warehouse crossing to see how traffic changes the time between picks. The 60-second tour introduces the model.
+**[AI Salon Consultation](https://kasynets.com/en/#showcase)**  
+Start with a photo, compare five styles and open a barber guide you can use to explain the cut you want.
 
-### [Warehouse Digital Twin](https://kasynets.com/warehouse-digital-twin/)
+**[Kasynets Smart Remote](https://github.com/muratovick06-alt/kasynets-smart-remote)**  
+When our family lost the TV remote, I built an ad-free Android replacement for our TCL. The public project documents how the phone finds and pairs with the TV.
 
-Change staffing or simulate an equipment failure, then compare the effects on capacity and queues. The figures come from the simulation.
+**Kasynets AI Buds**  
+A private prototype for spoken Hungarian–Bosnian and Ukrainian–Hungarian translation using a phone and ordinary earphones.
 
-## Android projects
+## Working with me
 
-- **[Kasynets Smart Remote](https://github.com/muratovick06-alt/kasynets-smart-remote)** — When our family lost the remote for our TCL TV, I built an ad-free Android remote we could use at home. The public repository explains local discovery, pairing and device compatibility.
-- **Kasynets AI Buds** — A private voice translation prototype for Hungarian–Bosnian and Ukrainian–Hungarian conversations using a phone and ordinary earphones.
+I’m Kenan Muratović, founder of Kasynets AI Solutions in Budapest. I use TypeScript, React and Tailwind CSS for web projects and native Java for Smart Remote. If a repetitive task is taking up your team’s time, [tell me how you handle it today](https://kasynets.com/en/#contact).
 
-## Tools and work
-
-I use TypeScript, React and Tailwind CSS for web projects, native Java for Smart Remote, and AI-assisted development across my work. I also create videos and visuals to explain how the projects work.
-
-If your team has a repetitive task you’d like to automate, [tell me how you handle it today](https://kasynets.com/en/#contact).
+[Kasynets portfolio](https://kasynets.com/en/) · [LinkedIn](https://www.linkedin.com/in/kenan-muratovic-19a36328b)
